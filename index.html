@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bookshelf App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Bookshelf App</h1>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Tambah Buku</h2>
+      <form id="bookForm" autocomplete="off">
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="title">Judul</label>
+            <input id="title" name="title" type="text" required />
+          </div>
+          <div class="form-group">
+            <label for="author">Penulis</label>
+            <input id="author" name="author" type="text" required />
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="year">Tahun</label>
+            <input id="year" name="year" type="number" min="0" required />
+          </div>
+          <div class="form-group checkbox">
+            <label>
+              <input id="isComplete" name="isComplete" type="checkbox" />
+              Selesai Dibaca
+            </label>
+          </div>
+        </div>
+        <div class="actions">
+          <button type="submit" class="btn primary">Tambah Buku</button>
+          <button type="reset" class="btn">Reset</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="shelves">
+      <div class="card">
+        <h2>Belum Selesai Dibaca</h2>
+        <div id="incompleteList" class="book-list"></div>
+      </div>
+      <div class="card">
+        <h2>Selesai Dibaca</h2>
+        <div id="completeList" class="book-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">Dibuat untuk submission Bookshelf App</footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

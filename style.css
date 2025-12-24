@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+:root { --bg:#0f172a; --card:#111827; --fg:#e5e7eb; --muted:#9ca3af; --primary:#22d3ee; --danger:#ef4444; }
+html,body { margin:0; padding:0; background:var(--bg); color:var(--fg); font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+
+.app-header { padding: 24px 16px; border-bottom: 1px solid #1f2937; text-align:center; }
+.app-header h1 { margin:0; font-size: 1.75rem; }
+
+.container { max-width: 1040px; margin: 24px auto; padding: 0 16px; }
+.card { background: var(--card); border: 1px solid #1f2937; border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+.card h2 { margin: 4px 0 16px; font-size: 1.25rem; }
+
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; }
+.form-group { display:flex; flex-direction:column; gap:6px; }
+.form-group.checkbox { justify-content:flex-end; }
+label { color: var(--muted); font-size: 0.9rem; }
+input[type="text"], input[type="number"] { width:100%; padding: 10px 12px; border-radius: 8px; border: 1px solid #374151; background:#0b1220; color: var(--fg); }
+
+.actions { margin-top: 12px; display:flex; gap:10px; }
+.btn { padding: 10px 14px; border-radius: 8px; border: 1px solid #374151; background:#0b1220; color: var(--fg); cursor:pointer; }
+.btn.primary { background: var(--primary); color:#001018; border-color: transparent; font-weight:600; }
+.btn.ghost { background: transparent; }
+.btn.danger { background: var(--danger); color: #fff; border-color: transparent; }
+.btn.small { padding:6px 10px; font-size: 0.9rem; }
+
+.shelves { display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+.book-list { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:10px; }
+.book-item { display:flex; justify-content:space-between; align-items:center; gap:10px; padding:12px; border:1px solid #1f2937; background:#0b1220; border-radius:10px; }
+.book-meta { display:flex; flex-direction:column; gap:4px; }
+.book-title { font-weight:600; }
+.book-sub { color: var(--muted); font-size: 0.9rem; }
+.book-actions { display:flex; gap:8px; }
+
+.app-footer { text-align:center; color: var(--muted); padding:24px 16px; border-top:1px solid #1f2937; margin-top:24px; }
+
+@media (max-width: 720px) {
+  .grid-2, .shelves { grid-template-columns: 1fr; }
+}
